@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Profile Photo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="suitGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="tieGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <clipPath id="circleClip">
+      <circle cx="200" cy="200" r="200"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#circleClip)">
+    <!-- Background -->
+    <rect width="400" height="400" fill="url(#bgGrad)"/>
+    <circle cx="330" cy="75" r="95" fill="#ffffff" opacity="0.08"/>
+    <circle cx="70" cy="340" r="110" fill="#ffffff" opacity="0.06"/>
+
+    <!-- Shoulders / Suit -->
+    <path d="M58 405 C62 315, 120 282, 200 282 C280 282, 338 315, 342 405 Z" fill="url(#suitGrad)"/>
+
+    <!-- White Shirt Collar -->
+    <polygon points="160,282 200,355 240,282" fill="#f8fafc"/>
+    <polygon points="154,282 184,322 172,276" fill="#e2e8f0"/>
+    <polygon points="246,282 216,322 228,276" fill="#e2e8f0"/>
+
+    <!-- Tie -->
+    <polygon points="193,298 207,298 212,370 200,388 188,370" fill="url(#tieGrad)"/>
+    <polygon points="191,288 209,288 205,302 195,302" fill="#1e40af"/>
+
+    <!-- Suit Lapels -->
+    <polygon points="154,282 122,320 156,365 186,338" fill="#334155" opacity="0.45"/>
+    <polygon points="246,282 278,320 244,365 214,338" fill="#334155" opacity="0.45"/>
+
+    <!-- Neck -->
+    <rect x="176" y="232" width="48" height="62" rx="22" fill="#e5b391"/>
+    <path d="M176 250 Q200 266 224 250 L224 236 L176 236 Z" fill="#d49b76" opacity="0.65"/>
+
+    <!-- Ears -->
+    <ellipse cx="136" cy="186" rx="12" ry="20" fill="#e0ab88"/>
+    <ellipse cx="264" cy="186" rx="12" ry="20" fill="#e0ab88"/>
+
+    <!-- Face -->
+    <path d="M138 168 C138 112, 262 112, 262 168 C262 222, 234 254, 200 254 C166 254, 138 222, 138 168 Z" fill="#f1c4a3"/>
+
+    <!-- Hair -->
+    <path d="M134 172 C130 118, 162 84, 204 84 C248 84, 272 116, 266 170 C262 145, 250 130, 234 126 C214 120, 184 124, 160 136 C146 143, 140 155, 134 172 Z" fill="#1e293b"/>
+    <path d="M150 120 C174 96, 224 94, 250 122 C228 110, 186 108, 150 120 Z" fill="#334155" opacity="0.5"/>
+
+    <!-- Eyebrows -->
+    <path d="M158 162 Q173 155 188 161" fill="none" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M212 161 Q227 155 242 162" fill="none" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Glasses & Eyes -->
+    <circle cx="174" cy="179" r="6" fill="#0f172a"/>
+    <circle cx="176" cy="177" r="2" fill="#ffffff"/>
+    <circle cx="226" cy="179" r="6" fill="#0f172a"/>
+    <circle cx="228" cy="177" r="2" fill="#ffffff"/>
+
+    <!-- Modern Thin Glasses -->
+    <rect x="150" y="166" width="44" height="28" rx="9" fill="#ffffff" fill-opacity="0.1" stroke="#1e293b" stroke-width="3"/>
+    <rect x="206" y="166" width="44" height="28" rx="9" fill="#ffffff" fill-opacity="0.1" stroke="#1e293b" stroke-width="3"/>
+    <line x1="194" y1="178" x2="206" y2="178" stroke="#1e293b" stroke-width="3"/>
+
+    <!-- Nose -->
+    <path d="M200 176 L196 203 Q200 208 206 204" fill="none" stroke="#cc936e" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Smile -->
+    <path d="M180 220 Q200 233 220 220" fill="none" stroke="#9f5842" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

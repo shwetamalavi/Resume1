@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Resume &amp; Bio-Data Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <header class="navbar" id="siteNavbar"></header>
+
+  <main>
+    <!-- Hero Landing Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="reveal visible">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            <span>Open to Opportunities &amp; Collaborations</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hello, I'm <span class="accent-text" id="homeFullName">Aarav Sharma</span>
+          </h1>
+
+          <div class="hero-subtitle" id="homeTitle">Full-Stack Software Engineer</div>
+
+          <p class="hero-intro" id="homeIntro">
+            Passionate software engineer crafting fast, accessible, and user-centered web applications with modern JavaScript, scalable APIs, and clean UI design.
+          </p>
+
+          <div class="hero-cta">
+            <a href="resume.html" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+              View Resume
+            </a>
+
+            <a href="biodata.html" class="btn btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              View Bio-Data
+            </a>
+
+            <button type="button" class="btn btn-outline" data-action="download-resume">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              Download Resume
+            </button>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div class="hero-meta-item">
+              <span class="hero-meta-value" id="homeExpValue">3+ Years</span>
+              <span class="hero-meta-label">Industry Experience</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-value" id="homeProjectsValue">15+ Projects</span>
+              <span class="hero-meta-label">Delivered End-to-End</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-value" id="homeLocationChip">Bengaluru, India</span>
+              <span class="hero-meta-label" id="homeAgeChip">Age 27</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-photo-card reveal visible">
+          <div class="hero-photo-ring">
+            <img id="homeProfilePhoto" src="assets/profile.svg" alt="Profile Photo">
+          </div>
+          <h2 class="hero-card-name" id="homeCardName">Aarav Sharma</h2>
+          <p class="hero-card-role" id="homeCardRole">Full-Stack Software Engineer</p>
+          <div class="hero-card-chips" id="homeTopSkills">
+            <span class="chip">JavaScript</span>
+            <span class="chip">React.js</span>
+            <span class="chip">Node.js</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Navigation Overview Cards -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2 class="section-title">
+            <span class="section-title-bar"></span>
+            Explore My Portfolio
+          </h2>
+          <button type="button" class="btn btn-sm btn-secondary" data-action="edit-profile">
+            Customize Profile Details
+          </button>
+        </div>
+
+        <div class="grid-3">
+          <a href="about.html" class="card reveal">
+            <div class="card-header">
+              <div class="card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+              </div>
+              <div>
+                <div class="card-title">About Me</div>
+                <div class="card-subtitle">Background &amp; Strengths</div>
+              </div>
+            </div>
+            <p class="timeline-desc">
+              Read my personal introduction, career objective, core strengths, hobbies, and languages known.
+            </p>
+          </a>
+
+          <a href="resume.html" class="card reveal">
+            <div class="card-header">
+              <div class="card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+              </div>
+              <div>
+                <div class="card-title">Interactive Resume</div>
+                <div class="card-subtitle">Experience, Skills &amp; PDF</div>
+              </div>
+            </div>
+            <p class="timeline-desc">
+              Explore structured education tables, technical stack, projects, internships, certifications, and PDF export.
+            </p>
+          </a>
+
+          <a href="biodata.html" class="card reveal">
+            <div class="card-header">
+              <div class="card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><circle cx="9" cy="10" r="2"></circle><line x1="15" y1="9" x2="17" y2="9"></line><line x1="15" y1="13" x2="17" y2="13"></line><path d="M7 16c.5-1.5 3.5-1.5 4 0"></path></svg>
+              </div>
+              <div>
+                <div class="card-title">Formal Bio-Data</div>
+                <div class="card-subtitle">Print &amp; PDF Ready</div>
+              </div>
+            </div>
+            <p class="timeline-desc">
+              Formatted personal bio-data sheet with auto-calculated age from date of birth, declaration, and signature.
+            </p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="siteFooter"></footer>
+  <script src="script.js"></script>
+</body>
+</html>

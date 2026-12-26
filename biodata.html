@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bio-Data | Resume &amp; Bio-Data Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="biodata">
+  <header class="navbar" id="siteNavbar"></header>
+
+  <main>
+    <section class="page-header">
+      <div class="container page-header-inner">
+        <div>
+          <h1>Personal Bio-Data</h1>
+          <p>Official bio-data format with auto-calculated age from date of birth, declaration, and print/PDF options.</p>
+        </div>
+        <div class="page-header-actions">
+          <button type="button" class="btn btn-glass" data-action="edit-profile">Edit Bio-Data</button>
+          <button type="button" class="btn btn-glass" data-action="print-page">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+            Print Bio-Data
+          </button>
+          <button type="button" class="btn btn-white" data-action="download-biodata">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Download Bio-Data as PDF
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="biodata-sheet reveal">
+          <div class="biodata-top">
+            <div class="biodata-title-block">
+              <div class="chip" style="margin-bottom:10px;">CURRICULUM BIO-DATA</div>
+              <h2 id="bioHeaderName">Aarav Sharma</h2>
+              <p id="bioHeaderRole">Software Engineer &bull; Indian</p>
+            </div>
+            <img id="bioPhoto" src="assets/profile.svg" alt="Bio-Data Profile Photo" class="biodata-photo">
+          </div>
+
+          <table class="biodata-table">
+            <tbody>
+              <tr>
+                <th>Full Name</th>
+                <td id="bioFullName">Aarav Sharma</td>
+              </tr>
+              <tr>
+                <th>Date of Birth</th>
+                <td id="bioDob">15 August 1999</td>
+              </tr>
+              <tr>
+                <th>Age</th>
+                <td id="bioAge">27 Years</td>
+              </tr>
+              <tr>
+                <th>Gender</th>
+                <td id="bioGender">Male</td>
+              </tr>
+              <tr>
+                <th>Nationality</th>
+                <td id="bioNationality">Indian</td>
+              </tr>
+              <tr>
+                <th>Occupation</th>
+                <td id="bioOccupation">Software Engineer</td>
+              </tr>
+              <tr>
+                <th>Address</th>
+                <td id="bioAddress"></td>
+              </tr>
+              <tr>
+                <th>Email ID</th>
+                <td id="bioEmail"></td>
+              </tr>
+              <tr>
+                <th>Phone Number</th>
+                <td id="bioPhone"></td>
+              </tr>
+              <tr>
+                <th>Educational Qualifications</th>
+                <td id="bioEducation"></td>
+              </tr>
+              <tr>
+                <th>Languages Known</th>
+                <td id="bioLanguages"></td>
+              </tr>
+              <tr>
+                <th>Hobbies</th>
+                <td id="bioHobbies"></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="biodata-declaration">
+            <h3>Declaration</h3>
+            <p class="timeline-desc" id="bioDeclaration"></p>
+          </div>
+
+          <div class="biodata-signoff">
+            <div class="biodata-date-place">
+              <div><strong>Place:</strong> <span id="bioPlace">Bengaluru</span></div>
+              <div><strong>Date:</strong> <span id="bioDate"></span></div>
+            </div>
+
+            <div class="biodata-signature-box">
+              <img id="bioSignatureImg" src="assets/signature.svg" alt="Signature">
+              <div class="biodata-signature-line" id="bioSignatureName">Aarav Sharma</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="no-print" style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:26px;">
+          <button type="button" class="btn btn-secondary" data-action="print-page">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+            Print Bio-Data
+          </button>
+          <button type="button" class="btn btn-primary" data-action="download-biodata">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Download Bio-Data as PDF
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="siteFooter"></footer>
+  <script src="script.js"></script>
+</body>
+</html>

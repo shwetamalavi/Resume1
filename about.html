@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Resume &amp; Bio-Data Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="about">
+  <header class="navbar" id="siteNavbar"></header>
+
+  <main>
+    <section class="page-header">
+      <div class="container page-header-inner">
+        <div>
+          <h1>About Me</h1>
+          <p>Personal background, career objective, strengths, hobbies, and languages known.</p>
+        </div>
+        <div class="page-header-actions">
+          <button type="button" class="btn btn-glass" data-action="edit-profile">Edit Details</button>
+          <a href="resume.html" class="btn btn-white">View Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container resume-stack">
+        <!-- Personal Introduction -->
+        <div class="card reveal">
+          <div style="display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-bottom:18px;">
+            <img id="aboutPhoto" src="assets/profile.svg" alt="Profile Photo" style="width:92px;height:92px;border-radius:50%;object-fit:cover;border:3px solid var(--brand-secondary);background:#fff;">
+            <div>
+              <h2 class="card-title" id="aboutName" style="font-size:1.45rem;">Aarav Sharma</h2>
+              <p class="hero-card-role" id="aboutRole" style="margin-bottom:0;">Full-Stack Software Engineer</p>
+            </div>
+          </div>
+          <h3 class="section-title" style="font-size:1.15rem;margin-bottom:10px;">
+            <span class="section-title-bar"></span>
+            Personal Introduction
+          </h3>
+          <p class="timeline-desc" id="aboutIntroText"></p>
+        </div>
+
+        <!-- Career Objective -->
+        <div class="card reveal">
+          <div class="card-header">
+            <div class="card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+            </div>
+            <div>
+              <h2 class="card-title">Career Objective</h2>
+              <p class="card-subtitle">Vision &amp; Professional Direction</p>
+            </div>
+          </div>
+          <p class="timeline-desc" id="aboutObjectiveText"></p>
+        </div>
+
+        <!-- Strengths & Languages/Hobbies Grid -->
+        <div class="grid-2">
+          <div class="card reveal">
+            <div class="card-header">
+              <div class="card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </div>
+              <div>
+                <h2 class="card-title">Key Strengths</h2>
+                <p class="card-subtitle">Core Personal &amp; Work Qualities</p>
+              </div>
+            </div>
+            <ul class="check-list" id="aboutStrengthsList"></ul>
+          </div>
+
+          <div style="display:grid;gap:24px;">
+            <div class="card reveal">
+              <div class="card-header">
+                <div class="card-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                </div>
+                <div>
+                  <h2 class="card-title">Hobbies &amp; Interests</h2>
+                  <p class="card-subtitle">Outside of Work</p>
+                </div>
+              </div>
+              <div class="pill-list" id="aboutHobbiesList"></div>
+            </div>
+
+            <div class="card reveal">
+              <div class="card-header">
+                <div class="card-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l6 6"></path><path d="M4 14l6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="M22 22l-5-10-5 10"></path><path d="M14 18h6"></path></svg>
+                </div>
+                <div>
+                  <h2 class="card-title">Languages Known</h2>
+                  <p class="card-subtitle">Communication Proficiency</p>
+                </div>
+              </div>
+              <div class="pill-list" id="aboutLanguagesList"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="siteFooter"></footer>
+  <script src="script.js"></script>
+</body>
+</html>
